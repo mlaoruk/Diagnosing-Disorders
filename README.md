@@ -3,7 +3,7 @@ For the HCC
 
 
 ## Created by:
-Mark L and Hosun L
+Mark L + Hosun L
 
 
 ## Repl.it WEBSITE LINK
@@ -11,7 +11,6 @@ https://diagnosing-disorders.markl987.repl.co/
 
 
 ## Inspiration
-We were inspired by the prize - the 300 bucks.
 
 
 ## What it does
